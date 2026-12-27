@@ -1,0 +1,6 @@
+{
+  "name": "YANISUSHI POS",
+  "description": "Application POS hors ligne de gestion des commandes, cuisine et administration pour le restaurant YANISUSHI (Benguerir).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
